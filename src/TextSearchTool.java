@@ -20,11 +20,16 @@ public class TextSearchTool {
 
                     System.out.println(line);
                 }
-                System.out.println("Search completed.");
+                if (found) {
+                    System.out.println("Search term found!");
+                } else {
+                    System.out.println("Search term not found.");
+                }
 	    } catch (IOException e) {
 	        e.printStackTrace();
 	    }
         }
 }
+
 
 
