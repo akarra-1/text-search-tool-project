@@ -9,18 +9,22 @@ public class TextSearchTool {
             System.out.print("Enter search term: ");
             String searchTerm = scanner.nextLine();
             System.out.println("You entered: " + searchTerm);
+	    boolean found = false;
             try (BufferedReader reader = new BufferedReader(new FileReader("article.txt"))) {
 		String line;
 
 		while ((line = reader.readLine()) != null) {
-				System.out.println(line);
-		}
+		    if (line.contains(searchTerm)) {
+	                found = true;
+		    }
+
+                    System.out.println(line);
+                }
+                System.out.println("Search completed.");
 	    } catch (IOException e) {
 	        e.printStackTrace();
 	    }
         }
 }
-
-
 
 
