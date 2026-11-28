@@ -8,6 +8,11 @@ public class TextSearchTool {
 	    Scanner scanner = new Scanner(System.in);
             System.out.print("Enter search term: ");
             String searchTerm = scanner.nextLine();
+
+	    if (searchTerm.trim().isEmpty()) {
+                System.out.println("Search term cannot be empty.");
+                return;	
+            }
             System.out.println("You entered: " + searchTerm);
 	    boolean found = false;
             try (BufferedReader reader = new BufferedReader(new FileReader("article.txt"))) {
@@ -26,10 +31,11 @@ public class TextSearchTool {
                     System.out.println("Search term not found.");
                 }
 	    } catch (IOException e) {
-	        e.printStackTrace();
+	        System.out.println("Error: Could not read article.txt.");
 	    }
         }
 }
+
 
 
 
