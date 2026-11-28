@@ -1,0 +1,5 @@
+Java is a programming language.
+Java is commonly used to develop software applications.
+Object-oriented programming is an important concept in Java.
+Python is another popular programming language.
+
