@@ -21,9 +21,8 @@ public class TextSearchTool {
 		while ((line = reader.readLine()) != null) {
 		    if (line.contains(searchTerm)) {
 	                found = true;
+			System.out.println(line);
 		    }
-
-                    System.out.println(line);
                 }
                 if (found) {
                     System.out.println("Search term found!");
@@ -35,7 +34,4 @@ public class TextSearchTool {
 	    }
         }
 }
-
-
-
 
