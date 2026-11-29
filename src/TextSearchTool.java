@@ -17,11 +17,12 @@ public class TextSearchTool {
 	    boolean found = false;
             try (BufferedReader reader = new BufferedReader(new FileReader("article.txt"))) {
 		String line;
-
+                int lineNumber = 0;
 		while ((line = reader.readLine()) != null) {
+		    lineNumber++;
 		    if (line.contains(searchTerm)) {
 	                found = true;
-			System.out.println(line);
+			System.out.println("Line " + lineNumber + ": " + line);
 		    }
                 }
                 if (found) {
